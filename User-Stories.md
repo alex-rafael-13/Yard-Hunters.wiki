@@ -62,3 +62,34 @@
     * I want to be able to click a delete button to delete a canceled event
       * So that I can delete any events that are no longer happening
  
+# Items For Sale
+
+## Creating Items
+* As a logged-in user, I want to be able to create a post for an item
+  * While on the 'items/new' page:
+    * I can write about an item I am planning to sell and post it
+      * So that I can advertise that item and inform other users where they can buy it
+
+## Viewing Items
+* As a logged-in user, I want to be able to see all the items being sold around me
+  * While on the '/market' page:
+    * I can scroll down to see all the items being sold near me
+      * So I can read and see if I want to buy that item
+* As a logged-in user, I want to be able to see a specific item and all its details
+  * While on the 'items/:item_id' page:
+    * I want to be able to see the item details such as the photos, condition, and price
+      * So I can plan to buy this item
+
+## Editing Events
+* As a logged-in user, I want to be able to edit any items I have posted
+  * While on the 'items/:item_id' or 'users/:user_id/items' pages:
+    * I want to be able to click an update button to make changes to an item I am selling
+      * So that I can fix any errors I make or new updates about my item.
+
+## Deleting Events
+* As a logged-in user, I want to be able to delete any items I have posted
+  * While on the 'items/:item_id' or 'users/:user_id/items' pages:
+    * I want to be able to click a delete button to delete an item I am no longer selling
+      * So that I can delete any items that are no longer available
+
+
