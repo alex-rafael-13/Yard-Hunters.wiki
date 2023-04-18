@@ -44,10 +44,10 @@ Once done with MVP features are complete and signed off as passing, these are so
 ### ASW Implementation
 * When posting an event/item, logged-in users can upload image files of approved file extensions.
 
-## Google Maps
+### Google Maps
 * A user is allowed to see where an event is taking place through google maps
 
-## Websockets and Live Direct Messaging
+### Websockets and Live Direct Messaging
 * A logged-in user will be getting live updates on their direct messages 
      
 
