@@ -1,4 +1,4 @@
-# Yard Hunters MVP Features
+## MVP Features
 Yard Hunters, an E-commerce site, is a web service where users can search for/post yard sales and food stands around their area
 
 ## New Account Creation, Login, Logout, and Guest/Demo Login
